@@ -14,7 +14,7 @@ In this project, you will be getting started with Infrared Interactive's iterati
   <div id="game"></div>
 
   <script type="text/javascript" src="https://rawgithub.com/craftyjs/Crafty/release/dist/crafty-min.js"></script>
-  <script src="./core.js"></script>
+  <script src="./core.js"></script> <!-- MAKE A CORE.JS FILE -->
   <script src="./script.js"></script>
 </body>
 
