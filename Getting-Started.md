@@ -23,3 +23,8 @@ In this project, you will be getting started with Infrared Interactive's iterati
 
 ### Creating the Player
 Start out in the `script.js` file.
+```javascript
+// createPlayer(PlayerXPos, PlayerYPos, PlayerWidth, PlayerHeight, PlayerColor, PlayerSpeed, PlayerJump)
+// This creates a player on the screen.
+createPlayer(30, 0, 30, 30, "red", 200, 300);
+```
