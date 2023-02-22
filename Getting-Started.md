@@ -14,9 +14,12 @@ In this project, you will be getting started with Infrared Interactive's iterati
   <div id="game"></div>
 
   <script type="text/javascript" src="https://rawgithub.com/craftyjs/Crafty/release/dist/crafty-min.js"></script>
-  <script src="./core.js"></script> 
-  <script src="./script.js"></script> <!-- MAKE A SCRIPT.JS FILE -->
+  <script type="text/javascript" src="https://raw.githubusercontent.com/InfraRodney/Infrared-Crafty/main/core.js"></script> 
+  <script type="text/javascript" src="./script.js"></script> <!-- MAKE A SCRIPT.JS FILE -->
 </body>
 
 </html>
 ```
+
+### Creating the Player
+Start out in the `script.js` file.
