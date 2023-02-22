@@ -28,3 +28,28 @@ Start out in the `script.js` file.
 // This creates a player on the screen.
 createPlayer(30, 0, 30, 30, "red", 200, 300);
 ```
+
+### Creating the Floor
+```javascript
+// createFloor(FloorXPos, FloorYPos, FloorWidth, FloorHeight, FloorColor)
+// This creates a floor on the screen.
+createFloor(0, 240, 600, 10, "black");
+```
+
+### Creating the Death Borders
+```javascript
+// createDeathBarrier(DeathBorderXPos, DeathBorderYPos, DeathBorderWidth, DeathBorderHeight)
+// This creates a death border that is off screen.
+createDeathBarrier(-10, 0, 10, 1200);
+createDeathBarrier(500, 0, 10, 1200);
+```
+
+## All Together Now
+```javascript
+createPlayer(30, 0, 30, 30, "red", 200, 300);
+createFloor(0, 240, 600, 10, "black");
+createDeathBarrier(-10, 0, 10, 1200);
+createDeathBarrier(500, 0, 10, 1200);
+```
+
+The engine is highly readable and easy to use, making a platformer game in just 4 lines of code.
