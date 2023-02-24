@@ -1,7 +1,7 @@
 List of all functions:
 ```javascript
 createPlayer(PlayerXPosition, PlayerYPosition, PlayerWidth, PlayerHeight, PlayerColor, PlayerSpeed, PlayerJumpHeight);
-createPlayer(PlayerXPosition, PlayerYPosition, PlayerWidth, PlayerHeight, PlayerColor, PlayerSpeed);
+createTPlayer(PlayerXPosition, PlayerYPosition, PlayerWidth, PlayerHeight, PlayerColor, PlayerSpeed);
 createFloor(FloorXPosition, FloorYPosition, FloorWidth, FloorHeight, FloorColor);
 createEntity(EntityXPosition, EntityYPosition, EntityWidth, EntityHeight, EntityColor, EntityGravity);
 createDeathBarrier(BarrierXPosition, BarrierYPosition, BarrierWidth, BarrierHeight);
